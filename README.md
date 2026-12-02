@@ -1,1 +1,1 @@
-#THIS IS THE OLD SOURCE CODE FOR THE BANIWORLD HOMEPAGE WHICH IS NO LONGER IN USE
+#Here is the archive of the first version of the BaniWorld homepage!
